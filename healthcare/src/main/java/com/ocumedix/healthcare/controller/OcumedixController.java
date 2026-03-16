@@ -1,6 +1,5 @@
 package com.ocumedix.healthcare.controller;
 
-import com.ocumedix.healthcare.model.UserMessage;
 import com.ocumedix.healthcare.model.UserMessageVO;
 import com.ocumedix.healthcare.service.UserMessageService;
 import org.springframework.beans.factory.annotation.Autowired;
