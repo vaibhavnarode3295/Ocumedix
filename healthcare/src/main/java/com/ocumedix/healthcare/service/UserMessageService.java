@@ -15,8 +15,6 @@ import java.time.LocalTime;
 public class UserMessageService {
     @Autowired
     private UserMessageRepo userMessageRepo;
-    @Autowired
-    private EmailService emailService;
 
     public void saveUser(UserMessageVO userMessage) throws Exception {
         UserMessage userDetail = new UserMessage();
@@ -24,6 +22,5 @@ public class UserMessageService {
         userDetail.setLocalDate(LocalDate.now());
         userDetail.setLocalTime(LocalTime.now());
         userMessageRepo.save(userDetail);
-        emailService.sendContactEmail(userMessage);
     }
 }
